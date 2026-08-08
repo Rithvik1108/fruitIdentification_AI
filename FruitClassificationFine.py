@@ -3,7 +3,7 @@ from tensorflow.keras.layers import Flatten
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 import matplotlib.pyplot as plt
 
-## DONE BY MARIEM ##
+
 
 sizeOfImage = 112
 numOfClassifications = 9
