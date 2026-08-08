@@ -3,7 +3,6 @@ from tensorflow.keras.layers import Flatten
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 import matplotlib.pyplot as plt
 
-## DONE BY MARIEM ##
 
 base_model = keras.applications.VGG16(
     weights="imagenet",
